@@ -1024,7 +1024,7 @@ main ul,.sheet ul{list-style:none; padding-left:0}
         <div class="chips" id="cl-f" role="group" aria-label="Filtra per corso"></div>
         <div class="cal-grid cal-27" id="cl-grid"></div>
         <p class="note ac-note" id="cl-empty" hidden>Nessuna data per questo corso.</p>
-        <div class="cta cd-cta"><a class="btn solid" href="https://wa.me/393299695400" target="_blank" rel="noopener">Richiedi informazioni</a><a class="btn" href="#academy" data-go="academy">Vedi i corsi</a></div>
+        <div class="cta cd-cta"><a class="btn solid" href="https://wa.me/393299695400" target="_blank" rel="noopener">Richiedi informazioni</a><a class="btn" href="programmi/Calendario-corsi-2027.pdf" target="_blank" rel="noopener">Scarica il calendario (PDF)</a><a class="btn" href="#academy" data-go="academy">Vedi i corsi</a></div>
       </div>
     </section>
   </div>
@@ -1338,6 +1338,11 @@ main ul,.sheet ul{list-style:none; padding-left:0}
    ["2027-02-14","cart",1],["2027-03-14","cart",2],["2027-04-11","dual",1],["2027-05-09","dual",2],["2027-06-13","cart",1],["2027-07-11","cart",2],
    ["2027-03-07","dsop",1],["2027-04-04","dsop",2],["2027-05-02","dlab",1],["2027-06-06","dlab",2]].forEach(function(r){ALLED.push(r)});
   ALLED.sort(function(a,b){return a[0]<b[0]?-1:a[0]>b[0]?1:0});
+  /* per il catalogo Academy: prossime date di un corso (id del calendario), da oggi, giorno e mese senza giorno della settimana */
+  window.NA_DATES=function(id,n){
+    var t=new Date();t.setHours(0,0,0,0);n=n>0?n:6;
+    return ALLED.filter(function(e){return e[1]===id&&parseD(e[0])>=t}).slice(0,n).map(function(e){
+      var d=parseD(e[0]);return {iso:e[0],giorno:d.getDate(),mese:MM[d.getMonth()],g:e[2]||0}})};
   function parseD(iso){var q=iso.split("-");return new Date(+q[0],+q[1]-1,+q[2])}
   function nextFor(id,n){var t=new Date();t.setHours(0,0,0,0);return ALLED.filter(function(e){return(!id||e[1]===id)&&parseD(e[0])>=t}).slice(0,n||1)}
   function gLabel(e){return e[3]?e[3]:e[2]?e[2]+"ª giornata":"Giornata unica"}
