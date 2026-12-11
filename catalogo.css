@@ -39,3 +39,7 @@
 .na-nav button[disabled]{opacity:.3;cursor:default}
 body.na-lock{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.na-card,.na-panel,.na-ov{transition:none;animation:none}}
+.na-card .na-next{margin:0;font-size:13px;color:#080808;font-weight:500}
+.na-panel .na-dates{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.na-dates li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 14px;border-radius:16px;background:rgba(8,8,8,.05);font-size:15px}
+.na-dates li span{font-size:13px;color:#5A5C60}

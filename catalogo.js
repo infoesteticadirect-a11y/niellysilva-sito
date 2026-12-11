@@ -2,6 +2,10 @@
 (function(){
   var WA='https://wa.me/393299695400';
   var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* id catalogo -> id calendario (script del calendario in index.html) */
+  var CAL={'ceretta-tiepida':'cer','ceretta-araba':'cera','pulizia-viso':'viso','pedicure-fresa-smalto':'ped','smalto-manicure-russa':'smr','smalto-manicure-base':'smb','ricostruzione-cartina':'cart','ricostruzione-dual-form':'dual','massaggio-brasiliano-sculpt':'sculpt','abbronzatura-brasiliana':'abb','pmu-sopracciglia':'dsop','pmu-labbra':'dlab','laminazione-ciglia-brow':'lam','extension-one-to-one':'one','soft-fast-volume':'soft','volume-lash-designer':'vld','lash-effects-masterclass':'fx'};
+  function hasDates(){return typeof window.NA_DATES==='function'}
+  function dates(c,n){if(!hasDates()||!CAL[c.id])return [];try{var r=window.NA_DATES(CAL[c.id],n||6);return Array.isArray(r)?r:[]}catch(e){return []}}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
   function slug(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
   window.initCatalog=function(container,data,mode){
@@ -28,6 +32,7 @@
         b.setAttribute('aria-haspopup','dialog');
         b.appendChild(el('span','na-k',c.categoria));b.appendChild(el('h3',null,c.titolo));
         if(c.sottotitolo)b.appendChild(el('p','na-s',c.sottotitolo));
+        var nd=dates(c,1)[0];if(nd)b.appendChild(el('p','na-next','Prossima data: '+nd.giorno+' '+nd.mese));
         var m=el('div','na-m');m.appendChild(el('span',null,c.durata||''));m.appendChild(el('b',null,c.quota||'Su richiesta'));b.appendChild(m);
         b.addEventListener('click',function(){openPanel(i)});grid.appendChild(b);cards.push(b)});
     }
@@ -58,8 +63,15 @@
       panel.appendChild(f);
       if(c.include&&c.include.length){panel.appendChild(el('h4',null,'Incluso'));var ul=el('ul');c.include.forEach(function(t){ul.appendChild(el('li',null,t))});panel.appendChild(ul)}
       if(c.note)panel.appendChild(el('p','na-d',c.note));
+      if(hasDates()){
+        panel.appendChild(el('h4',null,'Date disponibili'));var ds=dates(c,6);
+        if(ds.length){var dl=el('ul','na-dates');ds.forEach(function(d){var li=el('li');li.appendChild(el('b',null,d.giorno+' '+d.mese));if(d.g)li.appendChild(el('span',null,d.g+'ª giornata'));dl.appendChild(li)});panel.appendChild(dl)}
+        else panel.appendChild(el('p','na-d','Date su richiesta'));
+      }
       var a=el('div','na-act');
       if(c.pdf){var p=el('a','btn',"Scarica il programma (PDF)");p.href=c.pdf;p.target='_blank';p.rel='noopener';a.appendChild(p)}
+      if(hasDates()){var cb=el('a','btn','Vedi tutto il calendario');cb.href='#calendario';
+        cb.addEventListener('click',function(e){e.preventDefault();closePanel();location.hash='calendario'});a.appendChild(cb)}
       var w=el('a','btn solid','Richiedi informazioni su WhatsApp');
       w.href=WA+'?text='+encodeURIComponent('Ciao, sono interessata ad avere informazioni sul corso '+c.titolo+'.');w.target='_blank';w.rel='noopener';a.appendChild(w);
       panel.appendChild(a);
