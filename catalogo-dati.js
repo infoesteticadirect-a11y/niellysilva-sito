@@ -401,6 +401,21 @@ window.NA_COURSES=[
    "Assistenza post-formazione"
   ],
   "note": "La modella per la pratica finale è a cura dell'allieva."
+ },
+ {
+  "id": "pmu-eyeliner",
+  "categoria": "PMU",
+  "titolo": "Dermopigmentazione eyeliner",
+  "sottotitolo": "Solo su richiesta",
+  "descrizione": "Corso attivato solo su richiesta, senza date fisse in calendario. Scrivici su WhatsApp per informazioni.",
+  "durata": "",
+  "quota": "",
+  "kit": "",
+  "max": 0,
+  "pdf": "",
+  "include": [],
+  "note": "",
+  "visibile": true
  }
 ];
 window.NA_TREATMENTS=[];
