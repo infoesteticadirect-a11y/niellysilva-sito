@@ -364,34 +364,43 @@ window.NA_COURSES=[
  {
   "id": "pmu-sopracciglia",
   "categoria": "PMU",
-  "titolo": "PMU Sopracciglia",
-  "sottotitolo": "",
-  "descrizione": "Corso teorico e pratico dedicato alla dermopigmentazione delle sopracciglia: dalla preparazione della postazione allo studio del colore, fino al lavoro guidato su modella con le docenti.",
+  "titolo": "Dermopigmentazione sopracciglia",
+  "sottotitolo": "Tecnica pelo a pelo & sfumatura",
+  "descrizione": "Corso professionale con due tecniche: pelo a pelo, per ricreare l'effetto dei peli naturali, e sfumatura, per un effetto ombreggiato e delicato. 2 giornate formative, con un mese di intervallo tra la prima e la seconda.",
   "durata": "2 giornate",
-  "quota": "",
-  "kit": "Kit incluso con pigmenti Biotek e dermografo",
+  "quota": "€ 2.000",
+  "kit": "Kit incluso",
   "max": 4,
   "pdf": "./programmi/17_PMU-Sopracciglia.pdf",
   "include": [
-   "Attestato di partecipazione"
+   "Formazione teorica e pratica",
+   "Esercitazioni su manichino e pelle sintetica",
+   "Pratica finale su modella",
+   "Attestato di partecipazione",
+   "Assistenza post-formazione"
   ],
-  "note": ""
+  "note": "La modella per la pratica finale è a cura dell'allieva."
  },
  {
   "id": "pmu-labbra",
   "categoria": "PMU",
-  "titolo": "PMU Labbra",
-  "sottotitolo": "",
-  "descrizione": "Corso teorico e pratico dedicato alla dermopigmentazione delle labbra: dalla preparazione della postazione allo studio del colore, fino al lavoro guidato su modella con le docenti.",
+  "titolo": "Dermopigmentazione labbra",
+  "sottotitolo": "Lip blush & full lips",
+  "descrizione": "Corso professionale con due tecniche: lip blush, per un colore naturale e luminoso, e full lips, per un riempimento più intenso e uniforme. 2 giornate formative, con un mese di intervallo tra la prima e la seconda.",
   "durata": "2 giornate",
-  "quota": "",
-  "kit": "Kit incluso con pigmenti Biotek e dermografo",
+  "quota": "€ 2.000",
+  "kit": "Kit incluso",
   "max": 4,
   "pdf": "./programmi/18_PMU-Labbra.pdf",
   "include": [
-   "Attestato di partecipazione"
+   "Formazione teorica e pratica",
+   "Teoria dei colori e scelta dei pigmenti",
+   "Esercitazioni su manichino e pelle sintetica",
+   "Pratica finale su modella",
+   "Attestato di partecipazione",
+   "Assistenza post-formazione"
   ],
-  "note": ""
+  "note": "La modella per la pratica finale è a cura dell'allieva."
  }
 ];
 window.NA_TREATMENTS=[];
