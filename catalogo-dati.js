@@ -416,6 +416,74 @@ window.NA_COURSES=[
   "include": [],
   "note": "",
   "visibile": true
+ },
+ {
+  "id": "make-up-base",
+  "categoria": "Make-up",
+  "titolo": "Make-up base",
+  "sottotitolo": "",
+  "descrizione": "Due giornate per imparare le basi del make-up: teoria al mattino e pratica su modella al pomeriggio, con la realizzazione di un make-up completo.",
+  "durata": "2 giornate",
+  "quota": "€ 450",
+  "kit": "",
+  "max": 4,
+  "pdf": "./programmi/20_Make-up-Base.pdf",
+  "include": [
+   "Teoria e pratica con la docente",
+   "Attestato di partecipazione"
+  ],
+  "note": "La modella per la pratica è a cura dell'allieva."
+ },
+ {
+  "id": "make-up-avanzato",
+  "categoria": "Make-up",
+  "titolo": "Make-up avanzato",
+  "sottotitolo": "",
+  "descrizione": "Per chi ha già le basi del make-up e vuole perfezionare la propria tecnica: sfumatura, Smokey Eyes, Cut Crease, trucco glamour, ciglia finte e make-up fotografico, con attenzione a precisione, scelta dei colori e personalizzazione in base alla forma degli occhi e ai lineamenti del viso.",
+  "durata": "1 giornata",
+  "quota": "",
+  "kit": "",
+  "max": 4,
+  "pdf": "./programmi/21_Make-up-Avanzato.pdf",
+  "include": [
+   "Teoria e pratica con la docente",
+   "Attestato di partecipazione"
+  ],
+  "note": "Le due modelle per la pratica sono a cura dell'allieva."
+ },
+ {
+  "id": "make-up-sposa",
+  "categoria": "Make-up",
+  "titolo": "Make-up sposa",
+  "sottotitolo": "",
+  "descrizione": "Per le professioniste che vogliono specializzarsi nel trucco sposa: studio del viso, scelta dei colori, preparazione della pelle, tecniche di lunga durata, prova trucco, trucco fotografico e ritocchi durante la giornata.",
+  "durata": "1 giornata",
+  "quota": "",
+  "kit": "",
+  "max": 4,
+  "pdf": "./programmi/22_Make-up-Sposa.pdf",
+  "include": [
+   "Teoria e pratica con la docente",
+   "Attestato di partecipazione"
+  ],
+  "note": "Le due modelle per la pratica sono a cura dell'allieva."
+ },
+ {
+  "id": "piercing-professionale",
+  "categoria": "Piercing",
+  "titolo": "Piercing professionale",
+  "sottotitolo": "Tecniche, strumenti e sicurezza",
+  "descrizione": "Percorso dedicato a chi desidera avvicinarsi al mondo del piercing: tipologie, anatomia delle zone interessate, gioielli e materiali biocompatibili, preparazione della postazione, igiene e sterilizzazione, gestione del cliente, consenso informato e cura dopo il trattamento.",
+  "durata": "2 giornate",
+  "quota": "€ 700",
+  "kit": "",
+  "max": 4,
+  "pdf": "./programmi/23_Piercing-Professionale.pdf",
+  "include": [
+   "Teoria e pratica con la docente",
+   "Attestato di partecipazione"
+  ],
+  "note": "Le due modelle per la pratica sono a cura dell'allieva."
  }
 ];
 window.NA_TREATMENTS=[];
